@@ -2,7 +2,7 @@
   "descriptionHash": "E1C2ABFE30ACB6A145952520B0BF07745BFE5195B00112E0A6E2F24B8C1BE4C4AC9E24EF5BCC8EED3107ADA5CC7CA6DCF6391202793E9D8668B7FD067C3459A7",
   "descriptionLocation": "../../openapi.fixed.json",
   "lockFileVersion": "1.0.0",
-  "kiotaVersion": "1.39.0",
+  "kiotaVersion": "1.40.0",
   "clientClassName": "HealthSherpaOpenApiClient",
   "typeAccessModifier": "Public",
   "clientNamespaceName": "Soenneker.HealthSherpa.OpenApiClient",
